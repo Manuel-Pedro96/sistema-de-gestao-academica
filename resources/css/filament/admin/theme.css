@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌈 Variáveis de cor (usadas pelo Filament internamente) */
+:root {
+    --primary: 29 78 216;   /* Azul #1D4ED8 */
+    --danger: 220 38 38;    /* Vermelho #DC2626 */
+    --success: 22 163 74;   /* Verde #16A34A */
+    --warning: 234 179 8;   /* Amarelo #EAB308 */
+    --info: 59 130 246;     /* Azul Claro #3B82F6 */
+}
+
+/* 🎨 Personalização geral */
+body {
+    @apply bg-gray-50 text-gray-900;
+    font-family: 'Inter', sans-serif;
+}
+
+/* 🖼️ Sidebar */
+.filament-sidebar {
+    @apply bg-white border-r border-gray-200;
+}
+
+.filament-sidebar .fi-sidebar-item-active {
+    @apply bg-primary-100 text-primary-700;
+}
+
+/* 🔘 Botões */
+.filament-button {
+    @apply rounded-lg shadow-sm font-medium;
+}
+
+.filament-button.primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white;
+}
+
+.filament-button.danger {
+    @apply bg-red-600 hover:bg-red-700 text-white;
+}
+
+.filament-button.success {
+    @apply bg-green-600 hover:bg-green-700 text-white;
+}
+
+/* 📦 Cards */
+.filament-card {
+    @apply rounded-xl shadow-md border border-gray-200 bg-white;
+}
+
+/* 📑 Tabelas */
+.filament-tables-table {
+    @apply border border-gray-200 rounded-lg overflow-hidden;
+}
+
+.filament-tables-table th {
+    @apply bg-gray-100 text-gray-700 uppercase text-xs font-semibold;
+}
+
+.filament-tables-table tr:hover td {
+    @apply bg-gray-50;
+}

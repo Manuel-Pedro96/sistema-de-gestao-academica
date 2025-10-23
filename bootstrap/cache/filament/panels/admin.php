@@ -1,0 +1,158 @@
+<?php return array (
+  'livewireComponents' => 
+  array (
+    'app.filament.resources.ano-letivo-resource.pages.create-ano-letivo' => 'App\\Filament\\Resources\\AnoLetivoResource\\Pages\\CreateAnoLetivo',
+    'app.filament.resources.ano-letivo-resource.pages.edit-ano-letivo' => 'App\\Filament\\Resources\\AnoLetivoResource\\Pages\\EditAnoLetivo',
+    'app.filament.resources.ano-letivo-resource.pages.list-ano-letivos' => 'App\\Filament\\Resources\\AnoLetivoResource\\Pages\\ListAnoLetivos',
+    'app.filament.resources.avaliacao-resource.pages.create-avaliacao' => 'App\\Filament\\Resources\\AvaliacaoResource\\Pages\\CreateAvaliacao',
+    'app.filament.resources.avaliacao-resource.pages.edit-avaliacao' => 'App\\Filament\\Resources\\AvaliacaoResource\\Pages\\EditAvaliacao',
+    'app.filament.resources.avaliacao-resource.pages.list-avaliacaos' => 'App\\Filament\\Resources\\AvaliacaoResource\\Pages\\ListAvaliacaos',
+    'app.filament.resources.contato-resource.pages.create-contato' => 'App\\Filament\\Resources\\ContatoResource\\Pages\\CreateContato',
+    'app.filament.resources.contato-resource.pages.edit-contato' => 'App\\Filament\\Resources\\ContatoResource\\Pages\\EditContato',
+    'app.filament.resources.contato-resource.pages.list-contatos' => 'App\\Filament\\Resources\\ContatoResource\\Pages\\ListContatos',
+    'app.filament.resources.curso-resource.pages.create-curso' => 'App\\Filament\\Resources\\CursoResource\\Pages\\CreateCurso',
+    'app.filament.resources.curso-resource.pages.edit-curso' => 'App\\Filament\\Resources\\CursoResource\\Pages\\EditCurso',
+    'app.filament.resources.curso-resource.pages.list-cursos' => 'App\\Filament\\Resources\\CursoResource\\Pages\\ListCursos',
+    'app.filament.resources.disciplina-resource.pages.create-disciplina' => 'App\\Filament\\Resources\\DisciplinaResource\\Pages\\CreateDisciplina',
+    'app.filament.resources.disciplina-resource.pages.edit-disciplina' => 'App\\Filament\\Resources\\DisciplinaResource\\Pages\\EditDisciplina',
+    'app.filament.resources.disciplina-resource.pages.list-disciplinas' => 'App\\Filament\\Resources\\DisciplinaResource\\Pages\\ListDisciplinas',
+    'app.filament.resources.estudante-resource.pages.create-estudante' => 'App\\Filament\\Resources\\EstudanteResource\\Pages\\CreateEstudante',
+    'app.filament.resources.estudante-resource.pages.edit-estudante' => 'App\\Filament\\Resources\\EstudanteResource\\Pages\\EditEstudante',
+    'app.filament.resources.estudante-resource.pages.list-estudantes' => 'App\\Filament\\Resources\\EstudanteResource\\Pages\\ListEstudantes',
+    'app.filament.resources.estudante-responsavel-resource.pages.create-estudante-responsavel' => 'App\\Filament\\Resources\\EstudanteResponsavelResource\\Pages\\CreateEstudanteResponsavel',
+    'app.filament.resources.estudante-responsavel-resource.pages.edit-estudante-responsavel' => 'App\\Filament\\Resources\\EstudanteResponsavelResource\\Pages\\EditEstudanteResponsavel',
+    'app.filament.resources.estudante-responsavel-resource.pages.list-estudante-responsavels' => 'App\\Filament\\Resources\\EstudanteResponsavelResource\\Pages\\ListEstudanteResponsavels',
+    'app.filament.resources.instituicao-resource.pages.create-instituicao' => 'App\\Filament\\Resources\\InstituicaoResource\\Pages\\CreateInstituicao',
+    'app.filament.resources.instituicao-resource.pages.edit-instituicao' => 'App\\Filament\\Resources\\InstituicaoResource\\Pages\\EditInstituicao',
+    'app.filament.resources.instituicao-resource.pages.list-instituicaos' => 'App\\Filament\\Resources\\InstituicaoResource\\Pages\\ListInstituicaos',
+    'app.filament.resources.matricula-resource.pages.create-matricula' => 'App\\Filament\\Resources\\MatriculaResource\\Pages\\CreateMatricula',
+    'app.filament.resources.matricula-resource.pages.edit-matricula' => 'App\\Filament\\Resources\\MatriculaResource\\Pages\\EditMatricula',
+    'app.filament.resources.matricula-resource.pages.list-matriculas' => 'App\\Filament\\Resources\\MatriculaResource\\Pages\\ListMatriculas',
+    'app.filament.resources.municipio-resource.pages.create-municipio' => 'App\\Filament\\Resources\\MunicipioResource\\Pages\\CreateMunicipio',
+    'app.filament.resources.municipio-resource.pages.edit-municipio' => 'App\\Filament\\Resources\\MunicipioResource\\Pages\\EditMunicipio',
+    'app.filament.resources.municipio-resource.pages.list-municipios' => 'App\\Filament\\Resources\\MunicipioResource\\Pages\\ListMunicipios',
+    'app.filament.resources.nota-resource.pages.create-nota' => 'App\\Filament\\Resources\\NotaResource\\Pages\\CreateNota',
+    'app.filament.resources.nota-resource.pages.edit-nota' => 'App\\Filament\\Resources\\NotaResource\\Pages\\EditNota',
+    'app.filament.resources.nota-resource.pages.list-notas' => 'App\\Filament\\Resources\\NotaResource\\Pages\\ListNotas',
+    'app.filament.resources.pais-resource.pages.create-pais' => 'App\\Filament\\Resources\\PaisResource\\Pages\\CreatePais',
+    'app.filament.resources.pais-resource.pages.edit-pais' => 'App\\Filament\\Resources\\PaisResource\\Pages\\EditPais',
+    'app.filament.resources.pais-resource.pages.list-pais' => 'App\\Filament\\Resources\\PaisResource\\Pages\\ListPais',
+    'app.filament.resources.pessoa-resource.pages.create-pessoa' => 'App\\Filament\\Resources\\PessoaResource\\Pages\\CreatePessoa',
+    'app.filament.resources.pessoa-resource.pages.edit-pessoa' => 'App\\Filament\\Resources\\PessoaResource\\Pages\\EditPessoa',
+    'app.filament.resources.pessoa-resource.pages.list-pessoas' => 'App\\Filament\\Resources\\PessoaResource\\Pages\\ListPessoas',
+    'app.filament.resources.provincia-resource.pages.create-provincia' => 'App\\Filament\\Resources\\ProvinciaResource\\Pages\\CreateProvincia',
+    'app.filament.resources.provincia-resource.pages.edit-provincia' => 'App\\Filament\\Resources\\ProvinciaResource\\Pages\\EditProvincia',
+    'app.filament.resources.provincia-resource.pages.list-provincias' => 'App\\Filament\\Resources\\ProvinciaResource\\Pages\\ListProvincias',
+    'app.filament.resources.responsavel-resource.pages.create-responsavel' => 'App\\Filament\\Resources\\ResponsavelResource\\Pages\\CreateResponsavel',
+    'app.filament.resources.responsavel-resource.pages.edit-responsavel' => 'App\\Filament\\Resources\\ResponsavelResource\\Pages\\EditResponsavel',
+    'app.filament.resources.responsavel-resource.pages.list-responsavels' => 'App\\Filament\\Resources\\ResponsavelResource\\Pages\\ListResponsavels',
+    'app.filament.resources.status-matricula-resource.pages.create-status-matricula' => 'App\\Filament\\Resources\\StatusMatriculaResource\\Pages\\CreateStatusMatricula',
+    'app.filament.resources.status-matricula-resource.pages.edit-status-matricula' => 'App\\Filament\\Resources\\StatusMatriculaResource\\Pages\\EditStatusMatricula',
+    'app.filament.resources.status-matricula-resource.pages.list-status-matriculas' => 'App\\Filament\\Resources\\StatusMatriculaResource\\Pages\\ListStatusMatriculas',
+    'app.filament.resources.turma-resource.pages.create-turma' => 'App\\Filament\\Resources\\TurmaResource\\Pages\\CreateTurma',
+    'app.filament.resources.turma-resource.pages.edit-turma' => 'App\\Filament\\Resources\\TurmaResource\\Pages\\EditTurma',
+    'app.filament.resources.turma-resource.pages.list-turmas' => 'App\\Filament\\Resources\\TurmaResource\\Pages\\ListTurmas',
+    'app.filament.resources.user-resource.pages.create-user' => 'App\\Filament\\Resources\\UserResource\\Pages\\CreateUser',
+    'app.filament.resources.user-resource.pages.edit-user' => 'App\\Filament\\Resources\\UserResource\\Pages\\EditUser',
+    'app.filament.resources.user-resource.pages.list-users' => 'App\\Filament\\Resources\\UserResource\\Pages\\ListUsers',
+    'app.filament.pages.relatorio-entradas-por-ano' => 'App\\Filament\\Pages\\RelatorioEntradasPorAno',
+    'app.filament.pages.relatorio-estudantes-por-curso' => 'App\\Filament\\Pages\\RelatorioEstudantesPorCurso',
+    'app.filament.pages.relatorio-estudantes-por-instituicao' => 'App\\Filament\\Pages\\RelatorioEstudantesPorInstituicao',
+    'app.filament.pages.relatorio-estudantes-por-turma' => 'App\\Filament\\Pages\\RelatorioEstudantesPorTurma',
+    'app.filament.pages.relatorio-nominal-turma' => 'App\\Filament\\Pages\\RelatorioNominalTurma',
+    'filament.pages.dashboard' => 'Filament\\Pages\\Dashboard',
+    'app.filament.widgets.entradas-por-ano-chart' => 'App\\Filament\\Widgets\\EntradasPorAnoChart',
+    'app.filament.widgets.estatisticas-gerais-widget' => 'App\\Filament\\Widgets\\EstatisticasGeraisWidget',
+    'app.filament.widgets.estudantes-por-curso-chart' => 'App\\Filament\\Widgets\\EstudantesPorCursoChart',
+    'app.filament.widgets.evolucao-mensal-matriculas-chart' => 'App\\Filament\\Widgets\\EvolucaoMensalMatriculasChart',
+    'filament.widgets.account-widget' => 'Filament\\Widgets\\AccountWidget',
+    'filament.livewire.database-notifications' => 'Filament\\Livewire\\DatabaseNotifications',
+    'filament.pages.auth.edit-profile' => 'Filament\\Pages\\Auth\\EditProfile',
+    'filament.livewire.global-search' => 'Filament\\Livewire\\GlobalSearch',
+    'filament.livewire.notifications' => 'Filament\\Livewire\\Notifications',
+    'filament.pages.auth.login' => 'Filament\\Pages\\Auth\\Login',
+    'bezhan-salleh.filament-shield.resources.role-resource.pages.list-roles' => 'BezhanSalleh\\FilamentShield\\Resources\\RoleResource\\Pages\\ListRoles',
+    'bezhan-salleh.filament-shield.resources.role-resource.pages.create-role' => 'BezhanSalleh\\FilamentShield\\Resources\\RoleResource\\Pages\\CreateRole',
+    'bezhan-salleh.filament-shield.resources.role-resource.pages.view-role' => 'BezhanSalleh\\FilamentShield\\Resources\\RoleResource\\Pages\\ViewRole',
+    'bezhan-salleh.filament-shield.resources.role-resource.pages.edit-role' => 'BezhanSalleh\\FilamentShield\\Resources\\RoleResource\\Pages\\EditRole',
+  ),
+  'clusters' => 
+  array (
+  ),
+  'clusteredComponents' => 
+  array (
+  ),
+  'clusterDirectories' => 
+  array (
+  ),
+  'clusterNamespaces' => 
+  array (
+  ),
+  'pages' => 
+  array (
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Pages/RelatorioEntradasPorAno.php' => 'App\\Filament\\Pages\\RelatorioEntradasPorAno',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Pages/RelatorioEstudantesPorCurso.php' => 'App\\Filament\\Pages\\RelatorioEstudantesPorCurso',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Pages/RelatorioEstudantesPorInstituicao.php' => 'App\\Filament\\Pages\\RelatorioEstudantesPorInstituicao',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Pages/RelatorioEstudantesPorTurma.php' => 'App\\Filament\\Pages\\RelatorioEstudantesPorTurma',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Pages/RelatorioNominalTurma.php' => 'App\\Filament\\Pages\\RelatorioNominalTurma',
+    0 => 'Filament\\Pages\\Dashboard',
+  ),
+  'pageDirectories' => 
+  array (
+    0 => '/home/manuelgracianosahandopedro/academico/src/app/Filament/Pages',
+  ),
+  'pageNamespaces' => 
+  array (
+    0 => 'App\\Filament\\Pages',
+  ),
+  'resources' => 
+  array (
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/AnoLetivoResource.php' => 'App\\Filament\\Resources\\AnoLetivoResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/AvaliacaoResource.php' => 'App\\Filament\\Resources\\AvaliacaoResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/ContatoResource.php' => 'App\\Filament\\Resources\\ContatoResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/CursoResource.php' => 'App\\Filament\\Resources\\CursoResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/DisciplinaResource.php' => 'App\\Filament\\Resources\\DisciplinaResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/EstudanteResource.php' => 'App\\Filament\\Resources\\EstudanteResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/EstudanteResponsavelResource.php' => 'App\\Filament\\Resources\\EstudanteResponsavelResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/InstituicaoResource.php' => 'App\\Filament\\Resources\\InstituicaoResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/MatriculaResource.php' => 'App\\Filament\\Resources\\MatriculaResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/MunicipioResource.php' => 'App\\Filament\\Resources\\MunicipioResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/NotaResource.php' => 'App\\Filament\\Resources\\NotaResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/PaisResource.php' => 'App\\Filament\\Resources\\PaisResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/PessoaResource.php' => 'App\\Filament\\Resources\\PessoaResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/ProvinciaResource.php' => 'App\\Filament\\Resources\\ProvinciaResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/ResponsavelResource.php' => 'App\\Filament\\Resources\\ResponsavelResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/StatusMatriculaResource.php' => 'App\\Filament\\Resources\\StatusMatriculaResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/TurmaResource.php' => 'App\\Filament\\Resources\\TurmaResource',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources/UserResource.php' => 'App\\Filament\\Resources\\UserResource',
+    0 => 'BezhanSalleh\\FilamentShield\\Resources\\RoleResource',
+  ),
+  'resourceDirectories' => 
+  array (
+    0 => '/home/manuelgracianosahandopedro/academico/src/app/Filament/Resources',
+  ),
+  'resourceNamespaces' => 
+  array (
+    0 => 'App\\Filament\\Resources',
+  ),
+  'widgets' => 
+  array (
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Widgets/EntradasPorAnoChart.php' => 'App\\Filament\\Widgets\\EntradasPorAnoChart',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Widgets/EstatisticasGeraisWidget.php' => 'App\\Filament\\Widgets\\EstatisticasGeraisWidget',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Widgets/EstudantesPorCursoChart.php' => 'App\\Filament\\Widgets\\EstudantesPorCursoChart',
+    '/home/manuelgracianosahandopedro/academico/src/app/Filament/Widgets/EvolucaoMensalMatriculasChart.php' => 'App\\Filament\\Widgets\\EvolucaoMensalMatriculasChart',
+    0 => 'Filament\\Widgets\\AccountWidget',
+    1 => 'App\\Filament\\Widgets\\EstatisticasGeraisWidget',
+    2 => 'App\\Filament\\Widgets\\EntradasPorAnoChart',
+    3 => 'App\\Filament\\Widgets\\EstudantesPorCursoChart',
+    4 => 'App\\Filament\\Widgets\\EvolucaoMensalMatriculasChart',
+  ),
+  'widgetDirectories' => 
+  array (
+    0 => '/home/manuelgracianosahandopedro/academico/src/app/Filament/Widgets',
+  ),
+  'widgetNamespaces' => 
+  array (
+    0 => 'App\\Filament\\Widgets',
+  ),
+);
